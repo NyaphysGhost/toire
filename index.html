@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>トイレマップ - 近くの公衆トイレを検索</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🚻 トイレマップ</h1>
+            <p>近くの公衆トイレを探す</p>
+        </header>
+
+        <div class="controls">
+            <button id="findToilets" class="btn-primary">現在地から公衆トイレを探す</button>
+            <div id="status" class="status"></div>
+        </div>
+
+        <div class="map-container">
+            <div id="map"></div>
+        </div>
+
+        <div class="info-panel">
+            <h3>使い方</h3>
+            <ol>
+                <li>「現在地から公衆トイレを探す」ボタンをクリック</li>
+                <li>位置情報の使用を許可してください</li>
+                <li>近くの公衆トイレがマップ上に表示されます</li>
+                <li>マーカーをクリックすると詳細とルート案内が表示されます</li>
+            </ol>
+        </div>
+
+        <div id="toiletList" class="toilet-list"></div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
